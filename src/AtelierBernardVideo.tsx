@@ -1,4 +1,4 @@
-import {AbsoluteFill, Audio, Sequence} from 'remotion';
+import {AbsoluteFill, Sequence, staticFile, Audio} from 'remotion';
 import {IntroScene} from './scenes/IntroScene';
 import {BrandScene} from './scenes/BrandScene';
 import {ServicesScene} from './scenes/ServicesScene';
@@ -10,11 +10,9 @@ import {OutroScene} from './scenes/OutroScene';
 export const AtelierBernardVideo: React.FC = () => {
 	return (
 		<AbsoluteFill style={{backgroundColor: '#0C0C0C'}}>
-			{/* Background music - lofi royalty free */}
-			<Audio
-				src="https://cdn.pixabay.com/audio/2024/11/01/audio_4956b4eff1.mp3"
-				volume={0.3}
-			/>
+			{/* Background music - lofi royalty free
+			    Place a lofi mp3 file as public/music.mp3 to enable background music */}
+			{/* <Audio src={staticFile('music.mp3')} volume={0.3} /> */}
 
 			{/* Scene 1: Elegant intro with logo reveal (0-120 frames = 4s) */}
 			<Sequence from={0} durationInFrames={120}>
