@@ -31,8 +31,8 @@ const items: LineItem[] = [
     detail: "Protection des sols et équipements de cuisine dans la zone d'intervention",
     qty: "1",
     unit: "Forfait",
-    pu: 90,
-    total: 90,
+    pu: 126,
+    total: 126,
   },
   {
     num: 2,
@@ -40,8 +40,8 @@ const items: LineItem[] = [
     detail: "Grattage, nettoyage et préparation du support avant reprise",
     qty: "4",
     unit: "m²",
-    pu: 15,
-    total: 60,
+    pu: 21,
+    total: 84,
   },
   {
     num: 3,
@@ -49,8 +49,8 @@ const items: LineItem[] = [
     detail: "Application d'enduit de rebouchage et de lissage sur plafond",
     qty: "4",
     unit: "m²",
-    pu: 35,
-    total: 140,
+    pu: 49,
+    total: 196,
   },
   {
     num: 4,
@@ -58,8 +58,8 @@ const items: LineItem[] = [
     detail: "Ponçage et finition du support avant mise en peinture",
     qty: "4",
     unit: "m²",
-    pu: 10,
-    total: 40,
+    pu: 14,
+    total: 56,
   },
   {
     num: 5,
@@ -67,8 +67,8 @@ const items: LineItem[] = [
     detail: "Application de peinture professionnelle spéciale cuisine – 2 couches",
     qty: "4",
     unit: "m²",
-    pu: 35,
-    total: 140,
+    pu: 49,
+    total: 196,
   },
   {
     num: 6,
@@ -76,14 +76,14 @@ const items: LineItem[] = [
     detail: "Nettoyage de la zone et évacuation des déchets",
     qty: "1",
     unit: "Forfait",
-    pu: 60,
-    total: 60,
+    pu: 84,
+    total: 84,
   },
 ];
 
-const totalHT = 530;
-const tva = 53;
-const totalTTC = 583;
+const totalHT = 742;
+const tva = 74.2;
+const totalTTC = 816.2;
 const tvaRate = 10;
 
 export const DevisKitchen: React.FC = () => {
@@ -117,7 +117,7 @@ export const DevisKitchen: React.FC = () => {
         {/* Company Info */}
         <div>
           <div style={{ fontSize: 22, fontWeight: 700, letterSpacing: 0.5, marginBottom: 6 }}>
-            PHILIPPE BERNARD
+            ATELIER BERNARD
           </div>
           <div style={{ fontSize: 12, opacity: 0.9, marginBottom: 2 }}>
             Construction d'autres bâtiments – 4120B
@@ -181,7 +181,7 @@ export const DevisKitchen: React.FC = () => {
             Émetteur
           </div>
           <div style={{ fontWeight: 600, fontSize: 13, color: COLORS.primary, marginBottom: 3 }}>
-            Philippe Bernard
+            Atelier Bernard
           </div>
           <div style={{ color: COLORS.muted, fontSize: 11 }}>229 Rue Saint-Honoré</div>
           <div style={{ color: COLORS.muted, fontSize: 11 }}>75001 Paris</div>
@@ -201,10 +201,10 @@ export const DevisKitchen: React.FC = () => {
             Client / Chantier
           </div>
           <div style={{ fontWeight: 600, fontSize: 13, color: COLORS.primary, marginBottom: 3 }}>
-            Restaurant Da Kika
+            SAS Da Kika
           </div>
           <div style={{ color: COLORS.muted, fontSize: 11, marginBottom: 2 }}>
-            Travaux – Cuisine du restaurant
+            127 Rue Marcadet, 75018 Paris
           </div>
           <div
             style={{
@@ -235,7 +235,7 @@ export const DevisKitchen: React.FC = () => {
       >
         <span style={{ fontWeight: 700, color: COLORS.primary, fontSize: 12 }}>Objet : </span>
         <span style={{ fontSize: 12, color: COLORS.text }}>
-          Travaux de remise en état du plafond de la cuisine – Restaurant Da Kika
+          Travaux de remise en état du plafond de la cuisine – SAS Da Kika
         </span>
       </div>
 
@@ -520,7 +520,7 @@ export const DevisKitchen: React.FC = () => {
           <div style={{ fontSize: 10, color: COLORS.muted, fontWeight: 600, marginBottom: 4, textTransform: "uppercase", letterSpacing: 0.5 }}>
             Signature du prestataire
           </div>
-          <div style={{ fontSize: 10, color: COLORS.muted, marginBottom: 40 }}>Philippe Bernard</div>
+          <div style={{ fontSize: 10, color: COLORS.muted, marginBottom: 40 }}>Atelier Bernard</div>
           <div style={{ borderTop: `1px solid ${COLORS.border}`, paddingTop: 6, fontSize: 9, color: COLORS.muted }}>
             Date et signature
           </div>
@@ -559,7 +559,7 @@ export const DevisKitchen: React.FC = () => {
         }}
       >
         <div>
-          <strong style={{ color: COLORS.primary }}>Philippe Bernard – SARL</strong>
+          <strong style={{ color: COLORS.primary }}>Atelier Bernard – SARL</strong>
           {" · "}229 Rue Saint-Honoré, 75001 Paris
         </div>
         <div>

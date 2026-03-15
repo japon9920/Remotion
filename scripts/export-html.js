@@ -29,7 +29,7 @@ const items = [
     qty: "1",
     unit: "Forfait",
     pu: null,
-    total: 90,
+    total: 126,
   },
   {
     num: 2,
@@ -37,8 +37,8 @@ const items = [
     detail: "Grattage, nettoyage et préparation du support avant reprise",
     qty: "4",
     unit: "m²",
-    pu: 15,
-    total: 60,
+    pu: 21,
+    total: 84,
   },
   {
     num: 3,
@@ -46,8 +46,8 @@ const items = [
     detail: "Application d'enduit de rebouchage et de lissage sur plafond",
     qty: "4",
     unit: "m²",
-    pu: 35,
-    total: 140,
+    pu: 49,
+    total: 196,
   },
   {
     num: 4,
@@ -55,8 +55,8 @@ const items = [
     detail: "Ponçage et finition du support avant mise en peinture",
     qty: "4",
     unit: "m²",
-    pu: 10,
-    total: 40,
+    pu: 14,
+    total: 56,
   },
   {
     num: 5,
@@ -64,8 +64,8 @@ const items = [
     detail: "Application de peinture professionnelle spéciale cuisine – 2 couches",
     qty: "4",
     unit: "m²",
-    pu: 35,
-    total: 140,
+    pu: 49,
+    total: 196,
   },
   {
     num: 6,
@@ -74,7 +74,7 @@ const items = [
     qty: "1",
     unit: "Forfait",
     pu: null,
-    total: 60,
+    total: 84,
   },
 ];
 
@@ -102,7 +102,7 @@ const html = `<!DOCTYPE html>
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <title>Devis – Travaux cuisine Restaurant Da Kika</title>
+  <title>Devis – Travaux cuisine SAS Da Kika</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -134,7 +134,7 @@ const html = `<!DOCTYPE html>
   <!-- HEADER -->
   <div style="background:linear-gradient(135deg,${COLORS.primary} 0%,${COLORS.accent} 100%);border-radius:12px;padding:28px 32px;margin-bottom:28px;display:flex;justify-content:space-between;align-items:flex-start;color:#fff">
     <div>
-      <div style="font-size:22px;font-weight:700;letter-spacing:0.5px;margin-bottom:6px">PHILIPPE BERNARD</div>
+      <div style="font-size:22px;font-weight:700;letter-spacing:0.5px;margin-bottom:6px">ATELIER BERNARD</div>
       <div style="font-size:12px;opacity:.9;margin-bottom:2px">Construction d'autres bâtiments – 4120B</div>
       <div style="font-size:11px;opacity:.8;margin-bottom:2px">229 Rue Saint-Honoré, 75001 Paris</div>
       <div style="font-size:11px;opacity:.8;margin-bottom:2px">SIRET : 920 318 797 00015</div>
@@ -155,15 +155,15 @@ const html = `<!DOCTYPE html>
   <div style="display:flex;gap:20px;margin-bottom:28px">
     <div style="flex:1;background:${COLORS.light};border-radius:10px;padding:16px 20px;border:1px solid ${COLORS.border}">
       <div style="font-size:10px;font-weight:700;color:${COLORS.muted};text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">Émetteur</div>
-      <div style="font-weight:600;font-size:13px;color:${COLORS.primary};margin-bottom:3px">Philippe Bernard</div>
+      <div style="font-weight:600;font-size:13px;color:${COLORS.primary};margin-bottom:3px"Atelier Bernard</div>
       <div style="color:${COLORS.muted};font-size:11px">229 Rue Saint-Honoré</div>
       <div style="color:${COLORS.muted};font-size:11px">75001 Paris</div>
       <div style="color:${COLORS.muted};font-size:11px">SIREN : 920 318 797</div>
     </div>
     <div style="flex:1;background:${COLORS.light};border-radius:10px;padding:16px 20px;border:1px solid ${COLORS.border}">
       <div style="font-size:10px;font-weight:700;color:${COLORS.muted};text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">Client / Chantier</div>
-      <div style="font-weight:600;font-size:13px;color:${COLORS.primary};margin-bottom:3px">Restaurant Da Kika</div>
-      <div style="color:${COLORS.muted};font-size:11px;margin-bottom:4px">Travaux – Cuisine du restaurant</div>
+      <div style="font-weight:600;font-size:13px;color:${COLORS.primary};margin-bottom:3px">SAS Da Kika</div>
+      <div style="color:${COLORS.muted};font-size:11px;margin-bottom:4px">127 Rue Marcadet, 75018 Paris</div>
       <div style="display:inline-block;background:${COLORS.accent};color:#fff;border-radius:5px;padding:2px 8px;font-size:10px;font-weight:600">RÉNOVATION</div>
     </div>
   </div>
@@ -171,7 +171,7 @@ const html = `<!DOCTYPE html>
   <!-- OBJET -->
   <div style="background:${COLORS.light};border-radius:8px;padding:10px 18px;margin-bottom:22px;border-left:4px solid ${COLORS.accent}">
     <span style="font-weight:700;color:${COLORS.primary};font-size:12px">Objet : </span>
-    <span style="font-size:12px">Travaux de remise en état du plafond de la cuisine – Restaurant Da Kika</span>
+    <span style="font-size:12px">Travaux de remise en état du plafond de la cuisine – SAS Da Kika</span>
   </div>
 
   <!-- TABLE -->
@@ -219,17 +219,17 @@ const html = `<!DOCTYPE html>
     <div style="width:230px;background:${COLORS.light};border-radius:10px;padding:16px 18px;border:1px solid ${COLORS.border}">
       <div style="display:flex;justify-content:space-between;margin-bottom:8px;font-size:12px">
         <span style="color:${COLORS.muted}">Total HT</span>
-        <span style="font-weight:600">530,00 €</span>
+        <span style="font-weight:600">742,00 €</span>
       </div>
       <hr style="border:none;border-top:1px solid ${COLORS.border};margin-bottom:8px"/>
       <div style="display:flex;justify-content:space-between;margin-bottom:8px;font-size:12px">
         <span style="color:${COLORS.muted}">TVA 10%</span>
-        <span style="font-weight:600">53,00 €</span>
+        <span style="font-weight:600">74,20 €</span>
       </div>
       <hr style="border:none;border-top:1px solid ${COLORS.border};margin-bottom:12px"/>
       <div style="background:linear-gradient(135deg,${COLORS.primary} 0%,${COLORS.accent} 100%);border-radius:8px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;color:#fff">
         <span style="font-size:13px;font-weight:700">TOTAL TTC</span>
-        <span style="font-size:18px;font-weight:800">583,00 €</span>
+        <span style="font-size:18px;font-weight:800">816,20 €</span>
       </div>
       <div style="background:${COLORS.successBg};border-radius:6px;padding:6px 10px;margin-top:10px;text-align:center;font-size:10px;color:${COLORS.success};font-weight:600">
         TVA 10% – Travaux de rénovation
@@ -251,7 +251,7 @@ const html = `<!DOCTYPE html>
   <div style="display:flex;justify-content:space-between;gap:20px;margin-bottom:28px">
     <div style="flex:1;border:1px dashed ${COLORS.border};border-radius:10px;padding:16px 18px;text-align:center">
       <div style="font-size:10px;color:${COLORS.muted};font-weight:600;margin-bottom:4px;text-transform:uppercase;letter-spacing:.5px">Signature du prestataire</div>
-      <div style="font-size:10px;color:${COLORS.muted};margin-bottom:50px">Philippe Bernard</div>
+      <div style="font-size:10px;color:${COLORS.muted};margin-bottom:50px"Atelier Bernard</div>
       <div style="border-top:1px solid ${COLORS.border};padding-top:6px;font-size:9px;color:${COLORS.muted}">Date et signature</div>
     </div>
     <div style="flex:1;border:1px dashed ${COLORS.border};border-radius:10px;padding:16px 18px;text-align:center">
@@ -263,7 +263,7 @@ const html = `<!DOCTYPE html>
 
   <!-- FOOTER -->
   <div style="border-top:2px solid ${COLORS.border};padding-top:14px;display:flex;justify-content:space-between;align-items:center;font-size:9px;color:${COLORS.muted}">
-    <div><strong style="color:${COLORS.primary}">Philippe Bernard – SARL</strong> · 229 Rue Saint-Honoré, 75001 Paris</div>
+    <div><strong style="color:${COLORS.primary}">Atelier Bernard – SARL</strong> · 229 Rue Saint-Honoré, 75001 Paris</div>
     <div>SIRET 920 318 797 00015 · TVA FR07920318797 · APE 4120B</div>
     <div>Page 1/1</div>
   </div>
