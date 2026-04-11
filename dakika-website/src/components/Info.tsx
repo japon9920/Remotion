@@ -71,12 +71,18 @@ export function Info() {
             </div>
 
             <div className="space-y-4">
-              {hours.map((slot, i) => (
-                <div key={i} className="flex justify-between items-start gap-3 py-3 border-b border-kika-cream/10 last:border-0">
-                  <span className="font-body text-sm text-kika-cream/60 flex-shrink-0">{slot.days}</span>
-                  <span className="font-body text-sm font-semibold text-kika-cream text-right">{slot.time}</span>
-                </div>
-              ))}
+              {hours.map((slot, i) =>
+                slot.days ? (
+                  <div key={i} className="flex justify-between items-start gap-3 py-3 border-b border-kika-cream/10 last:border-0">
+                    <span className="font-body text-sm text-kika-cream/60 flex-shrink-0">{slot.days}</span>
+                    <span className="font-body text-sm font-semibold text-kika-cream text-right">{slot.time}</span>
+                  </div>
+                ) : (
+                  <p key={i} className="font-body text-xs italic text-kika-orange/70 pb-1">
+                    {slot.time}
+                  </p>
+                )
+              )}
             </div>
 
             {location.hasTerrace && (

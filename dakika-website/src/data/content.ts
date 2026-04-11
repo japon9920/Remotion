@@ -13,23 +13,22 @@ export const brand = {
   logoColor: "#F26522", // Couleur orange du logo pour le fallback SVG
   instagram: "https://www.instagram.com/dakikaparis/",
   phone: "01 42 57 13 29",
-  email: "bonjour@dakika.fr",    // REMPLACEZ par le vrai email si différent
+  email: "dakikaresto@gmail.com",
 };
 
 export const location = {
-  address: "6 Rue de la Font du But",
+  address: "6 Rue de la Fontaine du But",
   neighborhood: "Montmartre, Paris 18e",
   city: "Paris",
-  googleMapsUrl: "https://maps.google.com/?q=6+Rue+de+la+Font+du+But+75018+Paris",
+  googleMapsUrl: "https://maps.google.com/?q=6+Rue+de+la+Fontaine+du+But+75018+Paris",
   metro: "Lamarck-Caulaincourt (ligne 12)",
   description: "Au cœur de Montmartre, à deux pas de la butte.",
   hasTerrace: true,
 };
 
 export const hours = [
-  { days: "Lundi — Vendredi", time: "11h30 – 14h30 · 17h – 23h" },
-  { days: "Samedi", time: "11h30 – 14h30 · 17h – 23h" },
-  { days: "Dimanche", time: "Fermé" },
+  { days: "Lundi — Dimanche", time: "11h30 – 14h30 · 17h – 22h30" },
+  { days: "", time: "On ferme jamais. 😄" },
 ];
 
 // RÉSERVATION : remplacez l'URL par votre lien de réservation réel
