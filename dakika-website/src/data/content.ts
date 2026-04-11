@@ -11,26 +11,25 @@ export const brand = {
   // Exemple : "/assets/logo-dakika.svg" ou une URL absolue
   logo: null as string | null,
   logoColor: "#F26522", // Couleur orange du logo pour le fallback SVG
-  instagram: "https://www.instagram.com/dakika",
-  phone: "+33 1 XX XX XX XX",   // REMPLACEZ par le vrai numéro
-  email: "bonjour@dakika.fr",    // REMPLACEZ par le vrai email
+  instagram: "https://www.instagram.com/dakikaparis/",
+  phone: "01 42 57 13 29",
+  email: "bonjour@dakika.fr",    // REMPLACEZ par le vrai email si différent
 };
 
 export const location = {
-  address: "12 rue de la Roquette",  // REMPLACEZ par la vraie adresse
-  neighborhood: "Bastille, Paris 11e",
+  address: "6 Rue de la Font du But",
+  neighborhood: "Montmartre, Paris 18e",
   city: "Paris",
-  googleMapsUrl: "https://maps.google.com", // REMPLACEZ par le vrai lien Google Maps
-  metro: "Bastille (lignes 1, 5, 8)",       // REMPLACEZ
-  description: "En plein cœur du 11e, à deux pas de la place de la Bastille.",
+  googleMapsUrl: "https://maps.google.com/?q=6+Rue+de+la+Font+du+But+75018+Paris",
+  metro: "Lamarck-Caulaincourt (ligne 12)",
+  description: "Au cœur de Montmartre, à deux pas de la butte.",
   hasTerrace: true,
 };
 
 export const hours = [
-  { days: "Lundi — Vendredi", time: "12h – 15h / 19h – 23h" },
-  { days: "Samedi", time: "12h – 16h / 19h – 00h" },
-  { days: "Dimanche", time: "12h – 16h (brunch)" },
-  // REMPLACEZ par les vrais horaires
+  { days: "Lundi — Vendredi", time: "11h30 – 14h30 · 17h – 23h" },
+  { days: "Samedi", time: "11h30 – 14h30 · 17h – 23h" },
+  { days: "Dimanche", time: "Fermé" },
 ];
 
 // RÉSERVATION : remplacez l'URL par votre lien de réservation réel
